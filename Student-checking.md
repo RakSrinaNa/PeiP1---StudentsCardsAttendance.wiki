@@ -1,4 +1,3 @@
-# Student checking
 First make sure to configure the list of students that need to check and the periods.
 
 When the student will come to check, it will look something like this:
