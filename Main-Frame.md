@@ -1,6 +1,6 @@
 Basically this frame is the main thing you'll see and look like this:
 
-![Main Frame](http://puu.sh/eX89H/0d85ff3ec3.png)
+![Main Frame](http://puu.sh/f1wLR/00dd9ebb74.png)
 
 The is three main parts:
 
