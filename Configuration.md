@@ -1,6 +1,10 @@
 ### Users
 
-There is one files for registering users that need to check: Students.csv. This file is taking one name per line. **The users will only be added in the list if they are known in the database!**
+There is one files for registering users that need to check: Students.csv. 
+
+![CSV File in excel](http://puu.sh/f1xsh/13fe21081d.png)
+
+This file is taking one name per line and is exported as a csv file. **The users will only be added in the list if they are known in the database!**
 
 ### Staff members
 
