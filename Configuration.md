@@ -1,14 +1,17 @@
 ### Users
 
-There is two files for registering users: Students.csv to put users as students and Staff.csv for staff members.
+There is one files for registering users that need to check: Students.csv. This file is taking one name per line. **The users will only be added in the list if they are known in the database!**
 
-The two files are coded as the following: uid_card;name
+### Staff members
 
-NB: This system should change to only thake the name, uid will be retrieved from a database.
+Staff members have access to some more functionalities. You can add students when the app is running from the menu on the left:
 
-If you are part of the staff, you can add students when the app is running from the menu bar:
+![Adding manually](http://puu.sh/f1vvn/fde5d67a64.png)
 
-![Adding manually](http://puu.sh/eX9Nn/9fd6686d4c.png)
+To add a student, simply type his name and valid it.  
+You can also check manually a student by adding his name in the correct place. You can also use the popup menu on a name to check a student or remove him:
+
+![Popup menu](http://puu.sh/f1wxT/63b8486118.png)
 
 ### Config
 
