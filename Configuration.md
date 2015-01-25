@@ -11,17 +11,14 @@ This file is taking one name per line and is exported as a csv file.
 
 Staff members have access to some more functionalities. You can add students when the app is running from the menu on the left:
 
-![Adding manually](http://puu.sh/f1vvn/fde5d67a64.png)
+![Adding manually](http://puu.sh/f1MrR/b1adab558d.png)
 
 To add a student, simply type his name and valid it.  
-You can also check manually a student by adding his name in the correct place. You can also use the popup menu on a name to check a student or remove him:
+You can also check manually a student by adding his name in the correct place. 
 
-![Popup menu](http://puu.sh/f1wxT/63b8486118.png)
+This menu also give you the ability to add or remove a period for checking. The text to add one needs to be as  _xx_**h**_xx_**-**_yy_**h**_yy_ where xx and yy are the time to set.  
+**NB: It doesn't support the changement of day (like 23h00-01h00)!**  
+  
+You can also use the popup menu on a name to check a student or remove him:
 
-### Config.txt
-
-The main configuration is in the config.txt file.
-
-startHour : The hour when the first period is starting (0-23)  
-endHour : The hour when the last period is ending (1-24)  
-hourInterval : The duration of the periods (1-24)
+![Popup menu](http://puu.sh/f1Mwl/8f093ce7a5.png)
