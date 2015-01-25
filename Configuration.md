@@ -18,7 +18,7 @@ You can also check manually a student by adding his name in the correct place. Y
 
 ![Popup menu](http://puu.sh/f1wxT/63b8486118.png)
 
-### Config
+### Config.txt
 
 The main configuration is in the config.txt file.
 
