@@ -4,8 +4,10 @@ La configuration du programme se fait intégralement à l'intérieur de celui-ci
 
 La configuration est assez clair en elle-même:
 
-1. L'option de réglage des groupe permet d'ouvrir une nouvelle fenêtre permettant de gérer ceux-ci (étudiants composant le groupe ainsi que les périodes de validation). Cette partie est détaillé sur la [page de configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes)  
-2. La seconde option permet d'ajouter les nouvelles cartes détectées dans la base de donnée. Ainsi si une carte in connue est présentée devant le lecteur, le nom du propriétaire sera demandé. Il est alors possible par la suite d'intégrer cet étudiant dans un des différents groupes. ![Nouvelle carte ajout](http://puu.sh/g6BB3/0a48afe0dc.png)  
-3. La dernière option permet d'enregistrer toutes les validation des cartes dans un fichier CSV. Celui-ci se trouve dans le répertoire _RFID/Log/checked\backslash <année>.csv_. Celui-ci peut être ouvert par un logiciel tel qu'Excel. Chaque ligne représente une validation. la première colone donne l'_heure de validation_, la seconde le _nom du propriétaire de la carte_ et la dernière le _numéro de carte_. ![Log file](http://puu.sh/g6BZt/b32a8a503a.png)
+1. L'option de réglage des groupe permet d'ouvrir une nouvelle fenêtre permettant de gérer ceux-ci (étudiants composant le groupe ainsi que les périodes de validation). Cette partie est détaillé sur la [page de configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes).  
+2. La seconde option permet d'ajouter les nouvelles cartes détectées dans la base de donnée. Ainsi si une carte in connue est présentée devant le lecteur, le nom du propriétaire sera demandé. Il est alors possible par la suite d'intégrer cet étudiant dans un des différents groupes.  
+![Nouvelle carte ajout](http://puu.sh/g6BB3/0a48afe0dc.png)  
+3. La dernière option permet d'enregistrer toutes les validation des cartes dans un fichier CSV. Celui-ci se trouve dans le répertoire `RFID/Log/checked_<année>.csv`. Celui-ci peut être ouvert par un logiciel tel qu'Excel. Chaque ligne représente une validation. la première colone donne l'`heure de validation`, la seconde le `nom du propriétaire de la carte` et la dernière le `numéro de carte`.  
+![Log file](http://puu.sh/g6BZt/b32a8a503a.png)
 
 _A noter qu'un dossier "RFID" sera crée dans le même répertorie que l'exécutable de l'application. Celui-ci contient la configuration du programme ainsi que différents fichiers créés par le programme comme le log des différentes validations ainsi que les absents._
