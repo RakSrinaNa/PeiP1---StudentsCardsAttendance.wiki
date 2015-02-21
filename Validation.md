@@ -2,7 +2,7 @@ Premièrement il est nécessaire que vous ayez configuré au moins un groupe (Re
 
 ***
 
-Le principe n'est pas compliqué. Dès qu'un groupe doit valider, la liste des étudiants s'affiche dans la fenêtre principale (on peut noter que la période de validation s'affiche dans la bannière supérieure).  
+Le principe n'est pas compliqué. Dès qu'un groupe (c'est à dire tous les élèves le composant) doit valider, la liste des étudiants s'affiche dans la fenêtre principale (on peut noter que la période de validation s'affiche dans la bannière supérieure).  
 ![Tableau](http://puu.sh/g6D79/c29dca0862.png)  
 
 Il suffit alors qu'un élève présente sa carte devant le lecteur et celui-ci sera alors comptabilisé comme présent (son nom s'affiche alors en vert).   
