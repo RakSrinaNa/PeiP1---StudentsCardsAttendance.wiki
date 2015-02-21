@@ -27,8 +27,9 @@ Une nouvelle fenêtre apparaît:
 La gestion du groupe est similaire à la gestion de la liste des groupes. Pour retirer un élément (étudiant ou période) il suffit de faire un clic-droit sur celui-ci puis choisir l'option `supprimer`.
 
 ### Ajout d'un étudiant
-L'ajout d'un étudiant nécessite d'entrer son nom lorsque que la fenêtre prévu à cet effet apparaît.  
-__L'étudiant doit être connu dans la base de donnée pour qu'il soit ajouté dans la liste.__
+Pour ajouter un étudiant, cliquez sur le bouton prévu à cet effet. Il ne vous reste plus qu’à sélectionner l'étudiant dans la liste et valider.  
+
+![Liste](http://puu.sh/g6K7x/e5c200e8aa.png)
 
 ### Ajout d'une période
 L'ajout d'une période se fait en appuyant sur le bouton `ajouter une période`. Une fenêtre de dialogue va alors apparaître. Il est nécessaire d'entrer la période souhaitée sous le format suivant: aa**H**bb**-**cc**H**dd.
