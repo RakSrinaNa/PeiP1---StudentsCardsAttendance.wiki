@@ -1,6 +1,6 @@
 La fenêtre que vous verrez la plus part du temps est celle-ci:
 
-![Fenêtre principale](http://puu.sh/g6yLt/6ef52b7fb1.png)
+![Fenêtre principale](http://puu.sh/g6Bnd/3493f384c4.png)
 
 Elle se compose de de trois parties majeures:
 
