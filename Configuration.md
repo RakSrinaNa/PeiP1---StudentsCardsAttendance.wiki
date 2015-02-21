@@ -10,4 +10,6 @@ La configuration est assez clair en elle-même:
 3. La dernière option permet d'enregistrer toutes les validation des cartes dans un fichier CSV. Celui-ci se trouve dans le répertoire `RFID/Log/checked_<année>.csv`. Celui-ci peut être ouvert par un logiciel tel qu'Excel. Chaque ligne représente une validation. la première colone donne l'`heure de validation`, la seconde le `nom du propriétaire de la carte` et la dernière le `numéro de carte`.  
 ![Log file](http://puu.sh/g6BZt/b32a8a503a.png)
 
+***
+
 _A noter qu'un dossier "RFID" sera crée dans le même répertorie que l'exécutable de l'application. Celui-ci contient la configuration du programme ainsi que différents fichiers créés par le programme comme le log des différentes validations ainsi que les absents._
