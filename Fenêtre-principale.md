@@ -2,7 +2,7 @@ La fenêtre que vous verrez la plus part du temps est celle-ci:
 
 ![Fenêtre principale](http://puu.sh/g6Brp/c18fda7bcc.png)
 
-Elle se compose de de trois parties majeures:
+Elle se compose de de quatre parties majeures:
 
 1. La bannière en haut de l'écran indique l'heure actuelle ainsi que les périodes pour lesquelles les groupes doivent valider.
 2. Au centre la liste des étudiants devant valider leur présence durant le créneaux horaire. Si ceux-ci sont de couleur verte, c'est qu'il ont déjà validé pour cette session. Une couleur orange indique qu'il doivent valider leur présence.
