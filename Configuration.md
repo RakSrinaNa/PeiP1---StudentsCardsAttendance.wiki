@@ -1,24 +1,11 @@
-### Users
+La configuration du programme se fait intégralement à l'intérieur de celui-ci. Pour se faire il est nécessaire de présenter une carte du personnel devant le lecteur. A ce moment là, l'interface se transforme pour ressembler à celle ci-dessous:
 
-There is one files for registering users that need to check: Students.csv. 
+![Fenêtre du staff](http://puu.sh/g6Buo/2d31cd775e.png)
 
-![CSV File in excel](http://puu.sh/f1xsh/13fe21081d.png)
+La configuration est assez clair en elle-même:
 
-This file is taking one name per line and is exported as a csv file.  
-**The users will only be added in the list if they are known in the database!**
+1. L'option de réglage des groupe permet d'ouvrir une nouvelle fenêtre permettant de gérer ceux-ci (étudiants composant le groupe ainsi que les périodes de validation). Cette partie est détaillé sur la [page de configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes)  
+2. La seconde option permet d'ajouter les nouvelles cartes détectées dans la base de donnée. Ainsi si une carte in connue est présentée devant le lecteur, le nom du propriétaire sera demandé. Il est alors possible par la suite d'intégrer cet étudiant dans un des différents groupes. ![Nouvelle carte ajout](http://puu.sh/g6BB3/0a48afe0dc.png)  
+3. La dernière option permet d'enregistrer toutes les validation des cartes dans un fichier CSV. Celui-ci se trouve dans le répertoire _RFID/Log/checked\backslash <année>.csv_. Celui-ci peut être ouvert par un logiciel tel qu'Excel. Chaque ligne représente une validation. la première colone donne l'_heure de validation_, la seconde le _nom du propriétaire de la carte_ et la dernière le _numéro de carte_. ![Log file](http://puu.sh/g6BZt/b32a8a503a.png)
 
-### Staff members
-
-Staff members have access to some more functionalities. You can add students when the app is running from the menu on the left:
-
-![Adding manually](http://puu.sh/f1MrR/b1adab558d.png)
-
-To add a student, simply type his name and valid it.  
-You can also check manually a student by adding his name in the correct place. 
-
-This menu also give you the ability to add or remove a period for checking. The text to add one needs to be as  _xx_**h**_xx_**-**_yy_**h**_yy_ where xx and yy are the time to set.  
-**NB: It doesn't support the changement of day (like 23h00-01h00)!**  
-  
-You can also use the popup menu on a name to check a student or remove him:
-
-![Popup menu](http://puu.sh/f1Mwl/8f093ce7a5.png)
+_A noter qu'un dossier "RFID" sera crée dans le même répertorie que l'exécutable de l'application. Celui-ci contient la configuration du programme ainsi que différents fichiers créés par le programme comme le log des différentes validations ainsi que les absents._
