@@ -1,6 +1,6 @@
 La configuration du programme se fait intégralement à l'intérieur de celui-ci. Pour se faire il est nécessaire d'appuyer sur `Ctrl+Alt+P`. A ce moment là, l'interface se transforme pour ressembler à celle ci-dessous:
 
-![Fenêtre du staff](http://puu.sh/g6Buo/2d31cd775e.png)
+![Fenêtre du staff](http://puu.sh/gGD1U/22fa4fe733.png)
 
 La configuration est assez clair en elle-même:
 
