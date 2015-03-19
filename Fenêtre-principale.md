@@ -6,7 +6,8 @@ Elle se compose de quatre parties majeures:
 
 1. La bannière en haut de l'écran indique l'heure actuelle ainsi que les périodes pour lesquelles les groupes doivent valider.
 2. Au centre la liste des étudiants devant valider leur présence durant le créneaux horaire. Si ceux-ci sont de couleur verte, c'est qu'il ont déjà validé pour cette session. Une couleur orange indique qu'il doivent valider leur présence.
-3. La bannière au bas de l'application indique l'état du lecteur:
+3. La bannière au bas de l'application afficera différentes informations concernant le lecteur de cartes et la base de donnée:
+    * Impossibilité de se connecter à la  base de donnée. Une tentative de reconnexion sera effectuée toutes les 15 secondes. ![BDD erreur](http://puu.sh/gGDev/604d89be4d.png)
     * Lecteur non détecté ![Aucun lecteur](http://puu.sh/g6zEG/f540f74f27.png)
     * Aucune carte détectée ![Aucune carte](http://puu.sh/g6zHG/986b1b5a40.png)
     * Carte détectée:
