@@ -8,3 +8,7 @@
     * [Configuration du programme](https://github.com/MrCraftCod/RFID/wiki/Configuration)
     * [Configuration de la base de donnée](https://github.com/MrCraftCod/RFID/wiki/Configuration-de-la-base-de-donn%C3%A9e)
     * [Configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes)
+
+4. [Exportation/Importation d'un fichier SQL]()
+
+5. [Importation depuis un fichier CSV]()
