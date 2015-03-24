@@ -22,7 +22,7 @@ Pour modifier un groupe, faites un clic-droit sur celui-ci puis choisissez l'opt
 
 Une nouvelle fenêtre apparaît:  
 
-![Modifier groupe](http://puu.sh/g6GY1/98456631ce.png)
+![Modifier groupe](http://puu.sh/gO6Il/83995db1a7.png)
 
 La gestion du groupe est similaire à la gestion de la liste des groupes. Pour retirer un élément (étudiant ou période) il suffit de faire un clic-droit sur celui-ci puis choisir l'option `supprimer`.
 
@@ -32,8 +32,11 @@ Pour ajouter un étudiant, cliquez sur le bouton prévu à cet effet. Il ne vous
 ![Liste](http://puu.sh/g6K7x/e5c200e8aa.png)
 
 ### Ajout d'une période
-L'ajout d'une période se fait en appuyant sur le bouton `ajouter une période`. Une fenêtre de dialogue va alors apparaître. Il est nécessaire d'entrer la période souhaitée sous le format suivant: aa**H**bb**-**cc**H**dd.
+![Ajouter période](http://puu.sh/gO6Ym/2fbafe0d3b.png)
+L'ajout d'une période se fait en appuyant sur le bouton `ajouter une période` (il est possible de modifier une période avec un clic-droit). Une fenêtre de dialogue va alors apparaître. Il est nécessaire d'entrer la période souhaitée sous le format suivant: aa**H**bb**-**cc**H**dd.
 * aa : Le nombre d'heure de l'heure de début
 * bb : Le nombre de minutes de l'heure de début 
 * cc : Le nombre d'heure de l'heure de fin
 * dd : Le nombre de minutes de l'heure de fin
+
+De plus il est nécessaire de choisir les jours pour lesquels la période s'applique.
