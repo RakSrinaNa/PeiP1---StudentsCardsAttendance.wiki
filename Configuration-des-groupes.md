@@ -15,7 +15,7 @@ Pour ajouter un groupe, il suffit de cliquer sur le bouton prévu à cet effet. 
 ![Ajout d'un groupe](http://puu.sh/g6GN6/65b85cf020.jpg)
 
 ## Supprimer un groupe
-Pour supprimer un groupe, faites un clic-droit sur celui-ci puis choisissez l'option `supprimer le groupe`.
+Pour supprimer un groupe, faites un clic-droit sur celui-ci puis choisissez l'option `supprimer le groupe`. Vous pouvez aussi le sélectionner puis appuyer sur la touche `Suppr`.
 
 ## Modifier un groupe
 Pour modifier un groupe, faites un clic-droit sur celui-ci puis choisissez l'option `modifier le groupe`.
@@ -24,7 +24,7 @@ Une nouvelle fenêtre apparaît:
 
 ![Modifier groupe](http://puu.sh/gO6Il/83995db1a7.png)
 
-La gestion du groupe est similaire à la gestion de la liste des groupes. Pour retirer un élément (étudiant ou période) il suffit de faire un clic-droit sur celui-ci puis choisir l'option `supprimer`.
+La gestion du groupe est similaire à la gestion de la liste des groupes. Pour retirer un élément (étudiant ou période) il suffit de faire un clic-droit sur celui-ci puis choisir l'option `supprimer` ou bien avec avec la touche du clavier.
 
 ### Ajout d'un étudiant
 Pour ajouter un étudiant, cliquez sur le bouton prévu à cet effet. Il ne vous reste plus qu’à sélectionner le/les étudiant(s) dans la liste et valider. _Les étudiants apparaissant en orange sont ceux qui n'ont pas pu être trouvés dans la base de donnée_
