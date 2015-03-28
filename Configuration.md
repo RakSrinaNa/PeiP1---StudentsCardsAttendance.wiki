@@ -1,4 +1,4 @@
-La configuration du programme se fait intégralement à l'intérieur de celui-ci. Pour se faire il est nécessaire d'appuyer sur `Ctrl+Alt+P`. A ce moment là, l'interface se transforme pour ressembler à celle ci-dessous:
+La configuration du programme se fait intégralement à l'intérieur de celui-ci. Pour se faire il est nécessaire d'appuyer sur `Ctrl+Alt+P` ou cliquer sur la flèche dans le coin supérieur gauche de la fenêtre principale. A ce moment là, l'interface se transforme pour ressembler à celle ci-dessous:
 
 ![Fenêtre du staff](http://puu.sh/gGD1U/22fa4fe733.png)
 
