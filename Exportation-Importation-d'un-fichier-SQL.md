@@ -4,7 +4,7 @@ Il est possible d’interagir simplement avec la base de donnée à partir du pr
 
 Celui-ci vous permet d'exporter la base de donnée actuelle dans un fichier SQL. Il pourra par la suite être importé dans une autre base de donnée à partir du programme.
 
-**A noter que lors de l'importation, si vous utilisez un fichier crée par l'application, toute table précédemment nommé comme celle exportée sera SUPPRIMÉE!**
+**A noter que lors de l'importation, si vous utilisez un fichier crée par l'application, toute table précédemment nommé comme celle exportée sera SUPPRIMÉE! Autrement dit VOUS PERDEZ la base de donnée actuelle!**
 
 Il est totalement possible d'exécuté un fichier SQL fait par vos propres soins.
 
