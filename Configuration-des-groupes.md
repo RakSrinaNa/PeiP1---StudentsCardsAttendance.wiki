@@ -33,6 +33,7 @@ Pour ajouter un étudiant, cliquez sur le bouton prévu à cet effet. Il ne vous
 
 ### Ajout d'une période
 ![Ajouter période](http://puu.sh/gO6Ym/2fbafe0d3b.png)
+
 L'ajout d'une période se fait en appuyant sur le bouton `ajouter une période` (il est possible de modifier une période avec un clic-droit). Une fenêtre de dialogue va alors apparaître. Il est nécessaire d'entrer la période souhaitée sous le format suivant: aa**H**bb**-**cc**H**dd.
 * aa : Le nombre d'heure de l'heure de début
 * bb : Le nombre de minutes de l'heure de début 
