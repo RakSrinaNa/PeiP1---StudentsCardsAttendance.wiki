@@ -13,4 +13,4 @@ Elle se compose de quatre parties majeures:
     * Carte détectée:
         * Carte connue dans la base de donnée ![Carte connue](http://puu.sh/g6zJI/0cca64bf9e.png) 
         * Carte inconnue dans la base de donnée ![Carte inconnue](http://puu.sh/g6zQ7/c5ed1cb41f.png)
-4. Un bandeau supplémentaire s'affichera en appuyant sur `Ctrl+Alt+P` ou en cliquant sur la petite flèche dans le coin supérieur gauche. Celui-ci sera détaillé dans la partie [Configuration](https://github.com/MrCraftCod/RFID/wiki/Configuration).
+4. Un bandeau supplémentaire s'affichera en appuyant sur `Ctrl+Alt+P` ou en cliquant sur la petite flèche dans le coin supérieur gauche. Celui-ci sera détaillé dans la partie [Configuration](Configuration).
