@@ -1,4 +1,4 @@
-Premièrement il est nécessaire que vous ayez configuré au moins un groupe (Ref. [Configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes)).
+Premièrement il est nécessaire que vous ayez configuré au moins un groupe (Ref. [Configuration des groupes](Configuration-des-groupes)).
 
 ***
 
