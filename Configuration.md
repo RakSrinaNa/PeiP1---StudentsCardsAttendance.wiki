@@ -4,8 +4,8 @@ La configuration du programme se fait intégralement à l'intérieur de celui-ci
 
 La configuration est assez clair en elle-même:
 
-1. L'option de réglage des groupe permet d'ouvrir une nouvelle fenêtre permettant de gérer ceux-ci (étudiants composant le groupe ainsi que les périodes de validation). Cette partie est détaillé sur la [page de configuration des groupes](https://github.com/MrCraftCod/RFID/wiki/Configuration-des-groupes).
-2. La seconde option permet de configurer la base de donnée qui sera utilisée par le programme. Cette partie est détaillé sur [la page de configuration de la base de donnée](https://github.com/MrCraftCod/RFID/wiki/Configuration-de-la-base-de-donn%C3%A9e).
+1. L'option de réglage des groupe permet d'ouvrir une nouvelle fenêtre permettant de gérer ceux-ci (étudiants composant le groupe ainsi que les périodes de validation). Cette partie est détaillé sur la [page de configuration des groupes](Configuration-des-groupes).
+2. La seconde option permet de configurer la base de donnée qui sera utilisée par le programme. Cette partie est détaillé sur [la page de configuration de la base de donnée](Configuration-de-la-base-de-donn%C3%A9e).
 3. La troisième option permet de sélectionner le lecteur qui sera utilisé pour détecter les cartes étudiantes.
 4. L'option suivante permet d'ajouter les nouvelles cartes détectées dans la base de donnée. Ainsi si une carte inconnue est présentée devant le lecteur, le nom du propriétaire sera demandé. Il est alors possible par la suite d'intégrer cet étudiant dans un des différents groupes.  
 ![Nouvelle carte ajout](http://puu.sh/g6BB3/0a48afe0dc.png)  
